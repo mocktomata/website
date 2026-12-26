@@ -3,7 +3,9 @@ title: Introduction
 slug: /
 ---
 
-<img src="/website/img/mocktomata.png" height="200px" align="right"/>
+import useBaseUrl from '@docusaurus/useBaseUrl'
+
+<img src={useBaseUrl('/img/mocktomata.png')} height="200px" align="right"/>
 
 Welcome to [mocktomata], a behavior simulation system.
 

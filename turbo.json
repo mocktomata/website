@@ -2,6 +2,7 @@
   "$schema": "https://turborepo.com/schema.json",
   "tasks": {
     "build:doc": {
+      "env": ["SITE_BASE"],
       "outputs": ["build/**", ".docusaurus/**"]
     },
     "clear": {
