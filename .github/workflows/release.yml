@@ -27,22 +27,10 @@ jobs:
   docs:
     needs: code
     if: github.ref == 'refs/heads/main'
-    runs-on: ubuntu-latest
+    uses: repobuddy/.github/.github/workflows/pnpm-pages-deploy.yml@v2
     permissions:
-      contents: write
-    steps:
-      - uses: actions/checkout@v7
-      - uses: pnpm/action-setup@v6
-      - uses: actions/setup-node@v7
-        with:
-          node-version: lts/*
-          cache: pnpm
-
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm build:doc
-
-      - name: Publish to gh-pages
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./docusaurus/build
+      contents: write # push to gh-pages
+    with:
+      publish-dir: ./docusaurus/build
+      build-command: pnpm build:doc
+      node-version: lts/*

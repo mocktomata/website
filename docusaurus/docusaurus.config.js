@@ -11,7 +11,7 @@ const config = {
   title: 'mocktomata',
   tagline: 'The behavior simulation system',
   url: 'https://mocktomata.github.io',
-  baseUrl: '/website',
+  baseUrl: process.env.SITE_BASE ?? '/website',
   onBrokenLinks: 'warn', //'throw',
   onBrokenMarkdownLinks: 'warn',
   favicon: 'img/mocktomata.ico',

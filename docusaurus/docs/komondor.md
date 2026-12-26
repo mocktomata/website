@@ -2,11 +2,13 @@
 hide_title: true
 ---
 
+import useBaseUrl from '@docusaurus/useBaseUrl'
+
 ## `komondor`
 
 Hi, This is [`komondor`][komondor].
 
-I used to be a guard dog. <img src="/website/img/komondor.jpg" alt="komondor" width="20"/>
+I used to be a guard dog. <img src={useBaseUrl('/img/komondor.jpg')} alt="komondor" width="20"/>
 
 But nowadays, I'm one of the four mocktomata in the [mocktomata] family.
 
